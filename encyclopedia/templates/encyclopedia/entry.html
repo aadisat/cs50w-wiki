@@ -1,0 +1,17 @@
+{% extends "encyclopedia/layout.html" %}
+
+{% block title %}
+    {{ title }}
+{% endblock %}
+
+{% block body %}
+
+    {{ content|safe }}
+
+    <br>
+
+    <a href="{% url 'edit_page' title %}">
+        <button>Edit Page</button>
+    </a>
+
+{% endblock %}
